@@ -1,5 +1,0 @@
-Algorithm,Iterations,SplitLayer,TransmitPower_W,Sigma,Accuracy_pct,Energy_J,Delay_s,Leakage_bpe
-"Bayes-Split-Edge (Baseline, sigma=0)",20,6,0.419,0.0,70.3,1.5,4.26,inf
-"PA-BSE (Ours, eps_bar=1.0)",20,6,0.427,0.664,69.77,1.51,4.23,0.854
-Exhaustive Search (3-D),59200,6,0.254,0.664,69.77,1.39,5.0,0.854
-Random Search (equal budget),2795,6,0.355,0.664,69.77,1.48,4.53,0.854

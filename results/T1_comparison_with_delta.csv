@@ -1,6 +1,0 @@
-Method,SplitLayer,Power_W,Sigma,Accuracy_pct,Energy_J,Delay_s,DropRate,PerElem_Leakage
-BSE baseline (sigma=0),6,0.4192,0.0,70.3,1.505,4.256,0.0,inf
-PA-BSE (eps_bar=1.0),6,0.4273,0.6643,69.77,1.507,4.228,0.0,0.8538
-Exhaustive 3-D,6,0.2535,0.6643,69.77,1.392,5.0,0.0828,0.8538
-Random search (equal budget),6,0.3545,0.6643,69.77,1.484,4.529,0.0,0.8538
-DELTA (PA-BSE minus baseline),0,0.0081,0.6643 (abs),-0.53,0.003,-0.028,0.0,-
