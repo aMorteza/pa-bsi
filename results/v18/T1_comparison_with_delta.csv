@@ -1,0 +1,6 @@
+Method,SplitLayer,Power_W,Sigma,Accuracy_pct,Energy_J,Delay_s,DropRate,PerElem_Leakage
+BSI baseline (sigma=0),4,0.1608,0.0,70.3,0.841,4.247,0.0,inf
+PA-BSI (eps_bar=1.0),6,0.338,0.6643,69.77,1.479,4.615,0.0,0.8538
+Exhaustive 3-D,6,0.2501,0.6643,69.77,1.383,5.0,0.0939,0.8538
+Random search (equal budget),13,0.3828,1.3929,65.37,2.317,4.892,0.0,0.2999
+DELTA (PA-BSI minus baseline),2,0.1772,0.6643 (abs),-0.53,0.637,0.368,0.0,-

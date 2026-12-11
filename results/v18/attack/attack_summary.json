@@ -1,0 +1,189 @@
+{
+  "study1": [
+    {
+      "setting": "no privacy (sigma=0)",
+      "layer": 6,
+      "eps_bar": "none",
+      "sigma": 0.0,
+      "mse": 0.0012,
+      "ssim": 0.9536,
+      "psnr": 29.0729,
+      "ssim_drop_vs_unaware": 0.0
+    },
+    {
+      "setting": "eps_bar=0.5 (sigma=1.000)",
+      "layer": 6,
+      "eps_bar": 0.5,
+      "sigma": 1.0,
+      "mse": 0.0041,
+      "ssim": 0.7823,
+      "psnr": 23.9166,
+      "ssim_drop_vs_unaware": 0.1713
+    },
+    {
+      "setting": "eps_bar=0.75 (sigma=0.740)",
+      "layer": 6,
+      "eps_bar": 0.75,
+      "sigma": 0.7395,
+      "mse": 0.0031,
+      "ssim": 0.8264,
+      "psnr": 25.1522,
+      "ssim_drop_vs_unaware": 0.1272
+    },
+    {
+      "setting": "eps_bar=1.0 (sigma=0.577)",
+      "layer": 6,
+      "eps_bar": 1.0,
+      "sigma": 0.5774,
+      "mse": 0.0026,
+      "ssim": 0.8562,
+      "psnr": 25.9129,
+      "ssim_drop_vs_unaware": 0.0974
+    },
+    {
+      "setting": "eps_bar=2.0 (sigma=0.258)",
+      "layer": 6,
+      "eps_bar": 2.0,
+      "sigma": 0.2582,
+      "mse": 0.0017,
+      "ssim": 0.9162,
+      "psnr": 27.6227,
+      "ssim_drop_vs_unaware": 0.0374
+    }
+  ],
+  "study2": [
+    {
+      "layer": 0,
+      "name": "conv1_1",
+      "setting": "no privacy",
+      "sigma": 0.0,
+      "mse": 0.0003,
+      "ssim": 0.996,
+      "psnr": 34.7324,
+      "normalisation": "per element",
+      "eps_per_pixel": NaN
+    },
+    {
+      "layer": 0,
+      "name": "conv1_1",
+      "setting": "eps_bar=1.0",
+      "sigma": 0.6643,
+      "mse": 0.001,
+      "ssim": 0.9374,
+      "psnr": 29.9044,
+      "normalisation": "per element",
+      "eps_per_pixel": NaN
+    },
+    {
+      "layer": 4,
+      "name": "pool1",
+      "setting": "no privacy",
+      "sigma": 0.0,
+      "mse": 0.0011,
+      "ssim": 0.9656,
+      "psnr": 29.539,
+      "normalisation": "per element",
+      "eps_per_pixel": NaN
+    },
+    {
+      "layer": 4,
+      "name": "pool1",
+      "setting": "eps_bar=1.0",
+      "sigma": 0.6643,
+      "mse": 0.0026,
+      "ssim": 0.8383,
+      "psnr": 25.9059,
+      "normalisation": "per element",
+      "eps_per_pixel": NaN
+    },
+    {
+      "layer": 6,
+      "name": "relu2_1",
+      "setting": "no privacy",
+      "sigma": 0.0,
+      "mse": 0.0012,
+      "ssim": 0.9536,
+      "psnr": 29.0729,
+      "normalisation": "per element",
+      "eps_per_pixel": NaN
+    },
+    {
+      "layer": 6,
+      "name": "relu2_1",
+      "setting": "eps_bar=1.0",
+      "sigma": 0.6643,
+      "mse": 0.0028,
+      "ssim": 0.8399,
+      "psnr": 25.4868,
+      "normalisation": "per element",
+      "eps_per_pixel": NaN
+    },
+    {
+      "layer": 13,
+      "name": "relu3_2",
+      "setting": "no privacy",
+      "sigma": 0.0,
+      "mse": 0.005,
+      "ssim": 0.8271,
+      "psnr": 23.0112,
+      "normalisation": "per element",
+      "eps_per_pixel": NaN
+    },
+    {
+      "layer": 13,
+      "name": "relu3_2",
+      "setting": "eps_bar=1.0",
+      "sigma": 0.6643,
+      "mse": 0.0074,
+      "ssim": 0.7452,
+      "psnr": 21.3072,
+      "normalisation": "per element",
+      "eps_per_pixel": NaN
+    },
+    {
+      "layer": 0,
+      "name": "conv1_1",
+      "setting": NaN,
+      "sigma": 1.113,
+      "mse": 0.0015,
+      "ssim": 0.8916,
+      "psnr": 28.3905,
+      "normalisation": "per image",
+      "eps_per_pixel": 9.107
+    },
+    {
+      "layer": 4,
+      "name": "pool1",
+      "setting": NaN,
+      "sigma": 0.3216,
+      "mse": 0.0016,
+      "ssim": 0.9082,
+      "psnr": 28.0807,
+      "normalisation": "per image",
+      "eps_per_pixel": 9.107
+    },
+    {
+      "layer": 6,
+      "name": "relu2_1",
+      "setting": NaN,
+      "sigma": 0.6643,
+      "mse": 0.0028,
+      "ssim": 0.8399,
+      "psnr": 25.4865,
+      "normalisation": "per image",
+      "eps_per_pixel": 9.107
+    },
+    {
+      "layer": 13,
+      "name": "relu3_2",
+      "setting": NaN,
+      "sigma": 0.3216,
+      "mse": 0.006,
+      "ssim": 0.7932,
+      "psnr": 22.2735,
+      "normalisation": "per image",
+      "eps_per_pixel": 9.107
+    }
+  ],
+  "unaware_ssim": 0.9536
+}

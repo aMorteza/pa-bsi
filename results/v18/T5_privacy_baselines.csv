@@ -1,0 +1,21 @@
+Method,Evaluations,SplitLayer,LayerName,Power_W,Sigma,Accuracy_pct,Energy_J,Delay_s,PerElem_Leakage,Note,PA_BSI_gain_pts
+Exhaustive over sigma=0 (non-private optimum),36038,0,conv1_1,0.3964,0.0,70.3,1.389,5.0,inf,enumerates the sigma=0 slice; no privacy mechanism,-0.53
+"PA-BSI (joint l, P, sigma)",100,6,relu2_1,0.338,0.6643,69.77,1.479,4.615,0.8538,our method,-0.0
+"PA-BSI, no privacy budget",100,4,pool1,0.1608,0.0,70.3,0.841,4.247,inf,"eps_bar = inf, zero noise admissible: must recover BSI",-0.53
+"Exhaustive search, no privacy budget",576608,0,conv1_1,0.3964,0.0,70.3,1.389,5.0,inf,eps_bar = inf: enumerates the same space with no privacy constraint,-0.53
+"BSI (Bayesian, sigma=0)",100,4,pool1,0.1608,0.0,70.3,0.841,4.247,inf,"the BSI algorithm itself, not an enumeration",-0.53
+Exhaustive search (3-D),576608,6,relu2_1,0.2501,0.6643,69.77,1.383,5.0,0.8538,global optimum; ground truth,-0.0
+Noise-only DP (fixed split & power),36039,0,conv1_1,0.3964,0.6643,65.13,1.389,5.0,0.8538,non-private optimum plus the minimum compliant noise,4.64
+Fixed-noise (sigma at budget floor),36038,6,relu2_1,0.2501,0.6643,69.77,1.383,5.0,0.8538,sigma pinned; l and P searched exhaustively,-0.0
+Deepest-feasible-split heuristic,15584,15,relu3_3,0.3985,0.6643,42.53,2.62,5.0,0.8538,"maximise split depth, then optimise P and sigma",27.24
+"Fixed-split (l=0), optimise P and sigma",15584,0,conv1_1,0.3964,0.6643,65.13,1.389,5.0,0.8538,isolates the value of choosing l,4.64
+"Fixed-power (P=0.396), optimise l and sigma",592,6,relu2_1,0.3964,0.6643,69.77,1.498,4.342,0.8538,isolates the value of choosing P,-0.0
+Basic-BO (plain EI acquisition),100,6,relu2_1,0.338,0.6643,69.77,1.479,4.615,0.8538,"same surrogate, design and budget",-0.0
+DIRECT (deterministic global search),135,6,relu2_1,0.3,0.7857,68.8,1.466,4.85,0.6948,"Lipschitzian box subdivision; no surrogate, no randomness",0.97
+CMA-ES (evolutionary),105,6,relu2_1,0.4111,0.7857,68.8,1.502,4.286,0.6948,adaptive Gaussian search distribution,0.97
+RL (PPO),100,13,relu3_2,0.4268,0.9071,66.57,2.324,4.808,0.5738,policy-gradient search over the same space and budget,3.2
+"Random search (equal budget, one seed)",100,13,relu3_2,0.3828,1.3929,65.37,2.317,4.892,0.2999,uniform over the same space; see T11 for over-seed reliability,4.4
+Privacy-First (greedy),1,9,pool2,0.1,2.0,35.9,1.386,4.667,0.161,"minimises released leakage, then satisfies E and delay",33.87
+Compute-First (greedy),1,0,conv1_1,0.1,0.6643,1.57,0.367,5.0,0.8538,minimises device computation,68.2
+Transmit-First (greedy),1,9,pool2,0.1,0.6643,65.9,1.386,4.667,0.8538,minimises transmitted payload,3.87
+"P3SL-style (alpha=0.5, leakage in objective)",540570,4,pool1,0.1041,0.9071,61.03,0.8,5.0,0.5738,minimises weighted leakage+energy s.t. an accuracy floor,8.74

@@ -1,0 +1,13 @@
+layer,name,setting,sigma,mse,ssim,psnr,normalisation,eps_per_pixel
+0,conv1_1,no privacy,0.0,0.0003,0.996,34.7324,per element,
+0,conv1_1,eps_bar=1.0,0.6643,0.001,0.9374,29.9044,per element,
+4,pool1,no privacy,0.0,0.0011,0.9656,29.539,per element,
+4,pool1,eps_bar=1.0,0.6643,0.0026,0.8383,25.9059,per element,
+6,relu2_1,no privacy,0.0,0.0012,0.9536,29.0729,per element,
+6,relu2_1,eps_bar=1.0,0.6643,0.0028,0.8399,25.4868,per element,
+13,relu3_2,no privacy,0.0,0.005,0.8271,23.0112,per element,
+13,relu3_2,eps_bar=1.0,0.6643,0.0074,0.7452,21.3072,per element,
+0,conv1_1,,1.113,0.0015,0.8916,28.3905,per image,9.107
+4,pool1,,0.3216,0.0016,0.9082,28.0807,per image,9.107
+6,relu2_1,,0.6643,0.0028,0.8399,25.4865,per image,9.107
+13,relu3_2,,0.3216,0.006,0.7932,22.2735,per image,9.107

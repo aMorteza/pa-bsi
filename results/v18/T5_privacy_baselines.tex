@@ -1,0 +1,32 @@
+\begin{table}[t]
+\centering
+\caption{Comparison at a per-element budget of 1.0 bit/element. Bold: highest and lowest accuracy among methods that meet the budget.}
+\label{tab:baselines}
+\resizebox{\columnwidth}{!}{%
+\begin{tabular}{lrrrrrrrr}
+\toprule
+Method & Evaluations & SplitLayer & Power\_W & Sigma & Accuracy\_pct & Energy\_J & Delay\_s & PerElem\_Leakage \\
+\midrule
+Exhaustive over sigma=0 (non-private optimum) & 36038 & 0 & 0.3964 & 0.0 & 70.3 & 1.389 & 5.0 & $\infty$ \\
+PA-BSI (joint l, P, sigma) & 100 & 6 & 0.338 & 0.6643 & \textbf{69.77} & 1.479 & 4.615 & 0.8538 \\
+PA-BSI, no privacy budget & 100 & 4 & 0.1608 & 0.0 & 70.3 & 0.841 & 4.247 & $\infty$ \\
+Exhaustive search, no privacy budget & 576608 & 0 & 0.3964 & 0.0 & 70.3 & 1.389 & 5.0 & $\infty$ \\
+BSI (Bayesian, sigma=0) & 100 & 4 & 0.1608 & 0.0 & 70.3 & 0.841 & 4.247 & $\infty$ \\
+Exhaustive search (3-D) & 576608 & 6 & 0.2501 & 0.6643 & \textbf{69.77} & 1.383 & 5.0 & 0.8538 \\
+Noise-only DP (fixed split \& power) & 36039 & 0 & 0.3964 & 0.6643 & 65.13 & 1.389 & 5.0 & 0.8538 \\
+Fixed-noise (sigma at budget floor) & 36038 & 6 & 0.2501 & 0.6643 & \textbf{69.77} & 1.383 & 5.0 & 0.8538 \\
+Deepest-feasible-split heuristic & 15584 & 15 & 0.3985 & 0.6643 & 42.53 & 2.62 & 5.0 & 0.8538 \\
+Fixed-split (l=0), optimise P and sigma & 15584 & 0 & 0.3964 & 0.6643 & 65.13 & 1.389 & 5.0 & 0.8538 \\
+Fixed-power (P=0.396), optimise l and sigma & 592 & 6 & 0.3964 & 0.6643 & \textbf{69.77} & 1.498 & 4.342 & 0.8538 \\
+Basic-BO (plain EI acquisition) & 100 & 6 & 0.338 & 0.6643 & \textbf{69.77} & 1.479 & 4.615 & 0.8538 \\
+DIRECT (deterministic global search) & 135 & 6 & 0.3 & 0.7857 & 68.8 & 1.466 & 4.85 & 0.6948 \\
+CMA-ES (evolutionary) & 105 & 6 & 0.4111 & 0.7857 & 68.8 & 1.502 & 4.286 & 0.6948 \\
+RL (PPO) & 100 & 13 & 0.4268 & 0.9071 & 66.57 & 2.324 & 4.808 & 0.5738 \\
+Random search (equal budget, one seed) & 100 & 13 & 0.3828 & 1.3929 & 65.37 & 2.317 & 4.892 & 0.2999 \\
+Privacy-First (greedy) & 1 & 9 & 0.1 & 2.0 & 35.9 & 1.386 & 4.667 & 0.161 \\
+Compute-First (greedy) & 1 & 0 & 0.1 & 0.6643 & \textbf{1.57} & 0.367 & 5.0 & 0.8538 \\
+Transmit-First (greedy) & 1 & 9 & 0.1 & 0.6643 & 65.9 & 1.386 & 4.667 & 0.8538 \\
+P3SL-style (alpha=0.5, leakage in objective) & 540570 & 4 & 0.1041 & 0.9071 & 61.03 & 0.8 & 5.0 & 0.5738 \\
+\bottomrule
+\end{tabular}}
+\end{table}

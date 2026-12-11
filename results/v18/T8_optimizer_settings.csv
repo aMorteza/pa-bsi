@@ -1,0 +1,19 @@
+symbol,value,role
+lambda_base(0),100.0,"utility weight at start of run, Eq. (36)"
+lambda_base(T),1.0,"utility weight at end of run, Eq. (36)"
+lambda_g(0),0.0001,"gradient weight at start, Eq. (36)"
+lambda_g(T),1e-06,"gradient weight at end, Eq. (36)"
+lambda_p,1.0,"resource penalty weight, constant, Eq. (29)"
+lambda_priv,10.0,"privacy penalty weight, constant, Eq. (35)"
+xi,0.01,"EI exploration offset, Eq. (30)"
+beta_n,constant,"UCB confidence schedule, Eq. (31); theoretical = 2 log(|A| n^2 pi^2 / 6 delta)"
+delta,0.1,GP-UCB confidence parameter
+h,0.01,"finite-difference step for ||grad mu||, Eq. (32)"
+U_min,0.5,minimum-accuracy rejection threshold
+initial design,floor_per_layer,one configuration per split layer at the privacy floor
+N_init,37,"initial-design size: one point per split layer, each at the closed-form privacy floor"
+budget derivation,37 + 63 = 100,"set from this search space (576608 configs), not copied from BSI; 1/5766 of exhaustive"
+K (gradient),3000,candidates on which the Eq. (32) term is scored
+T,63,maximum BO iterations
+early stopping,none,every method spends its full budget
+GP kernel,"Matern(nu=2.5, l=0.2) x ConstantKernel","surrogate, Eq. (28)"

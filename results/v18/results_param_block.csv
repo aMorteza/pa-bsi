@@ -1,0 +1,4 @@
+Method,split_layer_l,transmit_power_P_W,noise_sigma,accuracy_U_pct,energy_E_J,energy_budget_J,delay_s,delay_budget_s,eps_bar_bit_per_elem,eps_bar_budget,drop_rate,feasible,evals_to_solution
+Baseline BSI (sigma=0),4,0.1608,0.0,70.3,0.841,5.0,4.247,5.0,inf,1.0,0.0,True,100
+PA-BSI (eps_bar=1.0),6,0.338,0.6643,69.77,1.479,5.0,4.615,5.0,0.8538,1.0,0.0,True,100
+Exhaustive (3-D),6,0.2501,0.6643,69.77,1.383,5.0,5.0,5.0,0.8538,1.0,0.0939,True,576608

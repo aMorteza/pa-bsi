@@ -1,0 +1,19 @@
+\begin{table}[t]
+\centering
+\caption{Attack success and classification accuracy as the budget is swept in bits per input pixel at split layer 6, where the expansion ratio is $d_l/d_x=10.67$. Rows marked not deployable require $\sigma$ above the profiled maximum.}
+\label{tab:attackpixel}
+\resizebox{\columnwidth}{!}{%
+\begin{tabular}{lrrrrrr}
+\toprule
+eps\_per\_pixel & sigma & accuracy\_pct & deployable & mse & ssim & psnr \\
+\midrule
+none & 0.0 & 70.3 & True & 0.0012 & 0.9536 & 29.0729 \\
+8.0 & 0.7395 & 69.6 & True & 0.0031 & 0.8264 & 25.1522 \\
+4.0 & 1.2111 & 62.57 & True & 0.0051 & 0.7495 & 22.9646 \\
+2.0 & 1.8354 & 40.3 & True & 0.0085 & 0.6661 & 20.7352 \\
+1.0 & 2.6843 & 9.7 & False & 0.0146 & 0.5779 & 18.3746 \\
+0.5 & 3.8593 & 0.57 & False & 0.0234 & 0.4981 & 16.312 \\
+0.25 & 5.5027 & 0.1 & False & 0.0355 & 0.4223 & 14.5138 \\
+\bottomrule
+\end{tabular}}
+\end{table}

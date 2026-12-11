@@ -1,0 +1,23 @@
+\begin{table}[t]
+\centering
+\caption{Reliability over seeds: success rate in reaching the exhaustive optimum, mean best accuracy, and mean evaluations to the optimum. Bold: best and worst.}
+\label{tab:reliability}
+\resizebox{\columnwidth}{!}{%
+\begin{tabular}{lrrrrr}
+\toprule
+Method & Budget & Seeds & Success\_pct & Mean\_best\_acc\_pct & Mean\_evals\_to\_opt \\
+\midrule
+PA-BSI & 100 & 10 & 90.0 & 69.58 & 14.7 \\
+Basic-BO & 100 & 10 & 90.0 & 69.56 & 19.3 \\
+CMA-ES & 100 & 10 & 40.0 & \textbf{64.26} & 66.0 \\
+RL (PPO) & 100 & 10 & 40.0 & 68.37 & 33.2 \\
+DIRECT & 100 & 1 & \textbf{0.0} & 68.8 &  \\
+Random search (n=100) & 100 & 50 & 14.0 & 67.34 & 63.1 \\
+Random search (n=600) & 600 & 50 & 48.0 & 68.96 & 224.0 \\
+Random search (n=3000) & 3000 & 50 & \textbf{96.0} & \textbf{69.73} & \textbf{813.9} \\
+Ablation: random search on the privacy floor & 100 & 50 & 78.0 & 69.33 & 42.3 \\
+Ablation: floor sweep only (no BO) & 37 & 10 & 70.0 & 69.17 & \textbf{7.0} \\
+Exhaustive search & 576608 & 1 & 100.0 & 69.77 & 576608.0 \\
+\bottomrule
+\end{tabular}}
+\end{table}

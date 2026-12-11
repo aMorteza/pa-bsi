@@ -1,0 +1,132 @@
+{
+  "eval_source": "ImageNet-Mini 1000",
+  "clean_accuracy": 0.703,
+  "grid_size": 576608,
+  "eps_bar": 1.0,
+  "c0": 1.0,
+  "sigma_range": [
+    0.0,
+    0.3,
+    0.4214,
+    0.5429,
+    0.6643,
+    0.7857,
+    0.9071,
+    1.0286,
+    1.15,
+    1.2714,
+    1.3929,
+    1.5143,
+    1.6357,
+    1.7571,
+    1.8786,
+    2.0
+  ],
+  "baseline_bse": {
+    "l": 4,
+    "P_t": 0.1608,
+    "E": 0.8413,
+    "delay": 4.2472,
+    "feasible": true,
+    "sigma": 0.0,
+    "U": 0.703,
+    "eps_bar": Infinity
+  },
+  "pa_bse": {
+    "l": 6,
+    "P_t": 0.338,
+    "E": 1.4787,
+    "delay": 4.6153,
+    "feasible": true,
+    "sigma": 0.6643,
+    "U": 0.6977,
+    "eps_bar": 0.8538
+  },
+  "exhaustive": {
+    "l": 6,
+    "P_t": 0.2501,
+    "E": 1.3834,
+    "delay": 5.0,
+    "feasible": true,
+    "sigma": 0.6643,
+    "U": 0.6977,
+    "eps_bar": 0.8538
+  },
+  "privacy_cost_pts": 0.5333333333333314,
+  "efficiency": {
+    "evals": 0,
+    "found_in_init": true,
+    "reached": true
+  },
+  "checks": {
+    "sigma=0 recovers baseline (A(l,0,0)==clean)": {
+      "pass": true,
+      "detail": "range [70.30,70.30]% vs clean 70.30%"
+    },
+    "per-element budget is layer-independent": {
+      "pass": true,
+      "detail": "eps_bar_dp(1)=0.5000 (no layer arg)"
+    },
+    "per-element budget decreasing in sigma": {
+      "pass": true,
+      "detail": "monotone"
+    },
+    "total budget: deeper split leaks less": {
+      "pass": true,
+      "detail": "l0=1605632 > l36=12544 bits"
+    },
+    "sigma=0 -> unbounded per-element leakage": {
+      "pass": true,
+      "detail": "eps_bar_dp(0)=inf"
+    },
+    "PA-BSI satisfies E/delay/privacy": {
+      "pass": true,
+      "detail": "E=1.48/5.0 delay=4.62/5.0 eps_bar=0.853775751369092/1.0"
+    },
+    "Baseline BSI satisfies E/delay/privacy": {
+      "pass": true,
+      "detail": "E=0.84/5.0 delay=4.25/5.0 eps_bar=inf/1.0"
+    },
+    "Exhaustive satisfies E/delay/privacy": {
+      "pass": true,
+      "detail": "E=1.38/5.0 delay=5.00/5.0 eps_bar=0.853775751369092/1.0"
+    },
+    "PA-BSI uses NON-ZERO noise (did not degenerate to baseline)": {
+      "pass": true,
+      "detail": "PA-BSI sigma=0.6643 (must be >0; sigma=0 would mean no privacy was applied)"
+    },
+    "PA-BSI == exhaustive optimum": {
+      "pass": true,
+      "detail": "PA-BSI 69.77% vs exhaustive 69.77%"
+    },
+    "PA-BSI with no privacy budget recovers BSI": {
+      "pass": true,
+      "detail": "PA-BSI(no budget) 70.30% sigma=0.0 vs BSI 70.30%"
+    },
+    "Exhaustive with no privacy budget recovers BSI": {
+      "pass": true,
+      "detail": "exhaustive(no budget) 70.30% vs BSI 70.30%"
+    },
+    "PA-BSI success rate >= equal-budget random search (over seeds)": {
+      "pass": true,
+      "detail": "PA-BSI 90.0% of seeds vs random 14.0% at 100 evaluations"
+    },
+    "param-block accuracy == optimizer accuracy": {
+      "pass": true,
+      "detail": "table 69.77% vs optimizer 69.77%"
+    },
+    "privacy cost is reported (not hidden)": {
+      "pass": true,
+      "detail": "at eps_bar=1.0: cost 0.53 pts (clean 70.30% -> 69.77%)"
+    },
+    "privacy-utility frontier has real spread": {
+      "pass": true,
+      "detail": "accuracy spans 66.5%-70.1% over the budget range"
+    },
+    "attack stage produced every artefact the draft cites": {
+      "pass": false,
+      "detail": "missing ['attack_vs_budget.csv', 'attack_vs_layer.csv', 'attack_vs_input_budget.csv', 'attack_benchmark.pdf', 'attack_qualitative.pdf', 'attack_qualitative_breakpoint.pdf']"
+    }
+  },
+  "all_passed": false
+}

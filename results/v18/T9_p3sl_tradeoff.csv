@@ -1,0 +1,6 @@
+alpha,split_layer,name,power_W,sigma,accuracy_pct,energy_J,eps_bar,meets_our_budget
+0.0,0,conv1_1,0.2114,0.3,66.57,0.751,1.7991,False
+0.25,4,pool1,0.1041,0.9071,61.03,0.8,0.5738,True
+0.5,4,pool1,0.1041,0.9071,61.03,0.8,0.5738,True
+0.75,4,pool1,0.1041,0.9071,61.03,0.8,0.5738,True
+1.0,13,relu3_2,0.3014,2.0,61.37,2.27,0.161,True

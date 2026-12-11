@@ -1,0 +1,21 @@
+Algorithm,Iterations,SplitLayer,TransmitPower_W,Sigma,Accuracy_pct,Energy_J,Delay_s,Leakage_bpe
+Exhaustive over sigma=0 (non-private optimum),36038,0,0.396,0.0,70.3,1.39,5.0,inf
+"PA-BSI (joint l, P, sigma)",100,6,0.338,0.664,69.77,1.48,4.62,0.854
+"PA-BSI, no privacy budget",100,4,0.161,0.0,70.3,0.84,4.25,inf
+"Exhaustive search, no privacy budget",576608,0,0.396,0.0,70.3,1.39,5.0,inf
+"BSI (Bayesian, sigma=0)",100,4,0.161,0.0,70.3,0.84,4.25,inf
+Exhaustive search (3-D),576608,6,0.25,0.664,69.77,1.38,5.0,0.854
+Noise-only DP (fixed split & power),36039,0,0.396,0.664,65.13,1.39,5.0,0.854
+Fixed-noise (sigma at budget floor),36038,6,0.25,0.664,69.77,1.38,5.0,0.854
+Deepest-feasible-split heuristic,15584,15,0.398,0.664,42.53,2.62,5.0,0.854
+"Fixed-split (l=0), optimise P and sigma",15584,0,0.396,0.664,65.13,1.39,5.0,0.854
+"Fixed-power (P=0.396), optimise l and sigma",592,6,0.396,0.664,69.77,1.5,4.34,0.854
+Basic-BO (plain EI acquisition),100,6,0.338,0.664,69.77,1.48,4.62,0.854
+DIRECT (deterministic global search),135,6,0.3,0.786,68.8,1.47,4.85,0.695
+CMA-ES (evolutionary),105,6,0.411,0.786,68.8,1.5,4.29,0.695
+RL (PPO),100,13,0.427,0.907,66.57,2.32,4.81,0.574
+"Random search (equal budget, one seed)",100,13,0.383,1.393,65.37,2.32,4.89,0.3
+Privacy-First (greedy),1,9,0.1,2.0,35.9,1.39,4.67,0.161
+Compute-First (greedy),1,0,0.1,0.664,1.57,0.37,5.0,0.854
+Transmit-First (greedy),1,9,0.1,0.664,65.9,1.39,4.67,0.854
+"P3SL-style (alpha=0.5, leakage in objective)",540570,4,0.104,0.907,61.03,0.8,5.0,0.574
