@@ -1,0 +1,5 @@
+method,queries,distinct_entries,note
+Exhaustive search,576608,1376.0,780 of them belong to feasible configurations
+PA-BSI,100,49.0,"mean over 10 seeds (min 39, max 59)"
+Basic-BO,100,55.8,"mean over 10 seeds (min 45, max 67)"
+Random search,100,93.4,mean over 50 seeds

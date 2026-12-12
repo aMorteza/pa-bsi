@@ -1,0 +1,3 @@
+Method,Seeds,Success_pct,Mean_best_acc_pct,Mean_evals_to_opt,Min_feasible_init,Success_pct_published,Mean_best_acc_pct_published,Mean_evals_to_opt_published
+PA-BSI,10,90.0,69.58,14.7,16,90.0,69.58,14.7
+Basic-BO,10,90.0,69.57,19.3,16,90.0,69.56,19.3
